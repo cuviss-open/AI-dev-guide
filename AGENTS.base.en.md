@@ -28,6 +28,7 @@ Read these only when the task involves matching code or style changes:
 ## Git Authorization
 
 - Commands such as `rm`, `git checkout -- <path>`, `git checkout .`, `git restore`, `git reset`, `git clean`, force push, history rewriting, and direct `.git/` edits are high-risk operations; do not run them unless the user explicitly names and allows the operation.
+- Never automatically credit AI systems, models, or tools in Git commits, including via `Co-Authored-By`, `Signed-off-by`, or `Generated with` lines. Never set an AI as author or committer. Preserve human credits specified by the user.
 - Do not run `git commit` or `git push` without explicit user permission.
 - Do not run highly destructive commands that delete, overwrite, rewrite, or move project files at scale without explicit user permission.
 - Do not rewrite history, discard user changes, clean untracked files, force push, or reset the worktree without explicit user permission.

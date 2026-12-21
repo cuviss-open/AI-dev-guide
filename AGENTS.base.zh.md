@@ -28,6 +28,7 @@
 ## Git 授权
 
 - `rm`、`git checkout -- <path>`、`git checkout .`、`git restore`、`git reset`、`git clean`、强推、重写历史、直接操作 `.git/` 等命令属于高危操作；除非用户明确点名允许，否则一律不得执行。
+- 禁止在 Git 提交中自动添加 AI、模型或工具署名，包括 `Co-Authored-By`、`Signed-off-by`、`Generated with` 等尾注。不得把 AI 设为作者或提交者。保留用户指定的真人署名。
 - 未经用户明确允许，不得执行 `git commit` 或 `git push`。
 - 未经用户明确允许，不得执行会删除、覆盖、重写或大规模移动项目文件的高破坏性命令。
 - 未经用户明确允许，不得重写历史、丢弃用户改动、清理未跟踪文件、强推或重置工作区。
